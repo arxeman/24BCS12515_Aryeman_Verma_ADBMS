@@ -1,0 +1,4 @@
+-- Write your PostgreSQL query statement below
+select Employee.name, Bonus.bonus from Employee
+left join bonus on Employee.empId=Bonus.empId
+where bonus<1000 or bonus is NULL;
